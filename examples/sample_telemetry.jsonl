@@ -1,0 +1,4 @@
+{"rack": "nv-rack-01", "gpu_temp_c": 61.2, "coolant_flow_lpm": 9.4, "robot_velocity_mps": 0.8}
+{"rack": "nv-rack-02", "gpu_temp_c": 103.8, "coolant_flow_lpm": 0.5, "robot_velocity_mps": 1.1}
+{"rack": "amr-unit-07", "gpu_temp_c": 54.0, "coolant_flow_lpm": 8.0, "robot_velocity_mps": 8.2}
+{"rack": "nv-rack-03", "gpu_temp_c": 63.4, "coolant_flow_lpm": 8.9, "robot_velocity_mps": 0.6}
